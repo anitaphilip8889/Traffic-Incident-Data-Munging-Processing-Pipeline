@@ -1,1 +1,23 @@
----
+About this file:
+
+This file was created from the second dataset called "selected_drivers_data.csv" to be used in the second half of the project to test hypothesis two, using the 'awk -F' command
+I was able to further cut down the columns from "selected_drivers_data.csv" into a new dataset called "Time_of_driving".
+
+Hypothesis 2:
+The proportion of car crashes occurring between 4 PM and 8 PM is greater than 50%. 
+
+awk -F',' '{print $2","$3","$4}' selected_drivers_data.csv > Time_of_driving.csv
+
+This dataset now only uses 11 columns :
+
+5.Crash Date/Time 
+6.Route Type 
+12.Collision Type 
+
+
+Note: This changed the number of columns from 11 -> 3
+
+
+
+
+
